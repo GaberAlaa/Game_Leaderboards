@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "title": "لوحة المتصدرين",
+    "subtitle": "أحسن اللاعبين في من سيربح المليون",
+    "timeframe_text": "كل الأوقات",
+    "dir": "rtl",
+    "live": "مباشر",
+    "reconnecting": "بيحاول يتصل…",
+    "champion": "البطل",
+    "tagline": "العب · نافس · اكسب",
+    "last_updated": "آخر تحديث",
+    "last_updated_text": "14:30:25",
+    "legends_title": "أساطير اللعبة",
+    "not_yet": "لسه محدش عملها",
+    "empty": "لسه مفيش ألعاب",
+    "labels": {
+      "rank": "#",
+      "player": "اللاعب",
+      "best_question": "أحسن سؤال",
+      "millions": "المليون",
+      "failed": "محاولات فاشلة",
+      "rerolls": "تغييرات فاضلة",
+      "time": "الوقت"
+    }
+  },
+  "players": [
+    {
+      "rank": 1,
+      "username": "@ahmed_elmasry",
+      "best_question": 15,
+      "millions": 3,
+      "failed": 2,
+      "rerolls_left": 3,
+      "time_seconds": 384
+    },
+    {
+      "rank": 2,
+      "username": "@youssef_99",
+      "best_question": 15,
+      "millions": 2,
+      "failed": 5,
+      "rerolls_left": 2,
+      "time_seconds": 418
+    },
+    {
+      "rank": 3,
+      "username": "كريم حسن",
+      "best_question": 15,
+      "millions": 1,
+      "failed": 4,
+      "rerolls_left": 1,
+      "time_seconds": 465
+    },
+    {
+      "rank": 4,
+      "username": "@mariam_cairo",
+      "best_question": 14,
+      "millions": 0,
+      "failed": 6,
+      "rerolls_left": 2,
+      "time_seconds": 352
+    },
+    {
+      "rank": 5,
+      "username": "@omar_abdelrahman_alexandria_eg",
+      "best_question": 14,
+      "millions": 0,
+      "failed": 3,
+      "rerolls_left": 1,
+      "time_seconds": 410
+    },
+    {
+      "rank": 6,
+      "username": "سلمى طارق",
+      "best_question": 13,
+      "millions": 0,
+      "failed": 7,
+      "rerolls_left": 2,
+      "time_seconds": 329
+    },
+    {
+      "rank": 7,
+      "username": "@ziad_dev",
+      "best_question": 13,
+      "millions": 0,
+      "failed": 4,
+      "rerolls_left": 0,
+      "time_seconds": 395
+    },
+    {
+      "rank": 8,
+      "username": "@nourhan_m",
+      "best_question": 12,
+      "millions": 0,
+      "failed": 5,
+      "rerolls_left": 1,
+      "time_seconds": 288
+    },
+    {
+      "rank": 9,
+      "username": "مصطفى عادل",
+      "best_question": 11,
+      "millions": 0,
+      "failed": 8,
+      "rerolls_left": 1,
+      "time_seconds": 312
+    },
+    {
+      "rank": 10,
+      "username": "@tamer_giza",
+      "best_question": 10,
+      "millions": 0,
+      "failed": 9,
+      "rerolls_left": 0,
+      "time_seconds": 244
+    }
+  ],
+  "legends": [
+    {
+      "key": "first_millionaire",
+      "title": "أول مليونير",
+      "username": "@ahmed_elmasry",
+      "date_text": "2 نوفمبر 2026"
+    },
+    {
+      "key": "no_reroll_millionaire",
+      "title": "مليونير من غير ما يغيّر ولا سؤال",
+      "username": "@ahmed_elmasry",
+      "date_text": "18 نوفمبر 2026"
+    },
+    {
+      "key": "first_fail_q14",
+      "title": "أول واحد يقع في السؤال 14",
+      "username": null,
+      "date_text": null
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>من سيربح المليون</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="space-backdrop" aria-hidden="true">
+    <div class="stars-layer stars-sm"></div>
+    <div class="stars-layer stars-md"></div>
+    <div class="nebula nebula-top"></div>
+    <div class="nebula nebula-bottom"></div>
+  </div>
+
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand-wordmark" aria-label="من سيربح المليون">
+        <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="emblemRing" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFE484"/>
+              <stop offset="50%" stop-color="#F5B942"/>
+              <stop offset="100%" stop-color="#B87A14"/>
+            </linearGradient>
+            <radialGradient id="emblemCore" cx="50%" cy="45%" r="55%">
+              <stop offset="0%" stop-color="#253A8A"/>
+              <stop offset="100%" stop-color="#0B1130"/>
+            </radialGradient>
+          </defs>
+          <circle cx="32" cy="32" r="29" fill="url(#emblemCore)" stroke="url(#emblemRing)" stroke-width="2.5"/>
+          <circle cx="32" cy="32" r="23" stroke="rgba(245, 196, 81, 0.38)" stroke-width="1.2" stroke-dasharray="3 3"/>
+          <path d="M32 11L37.8 26.2L53 32L37.8 37.8L32 53L26.2 37.8L11 32L26.2 26.2L32 11Z" fill="url(#emblemRing)" fill-opacity="0.22" stroke="url(#emblemRing)" stroke-width="1.8" stroke-linejoin="round"/>
+          <circle cx="32" cy="32" r="6.5" fill="url(#emblemRing)"/>
+        </svg>
+        <span class="brand-name">من سيربح المليون</span>
+      </div>
+
+      <div class="header-center">
+        <h1 id="page-title" class="page-title"></h1>
+        <p id="page-subtitle" class="page-subtitle"></p>
+        <div id="timeframe-badge" class="timeframe-badge" hidden></div>
+      </div>
+
+      <div class="header-status">
+        <div id="status-badge" class="status-badge is-live" hidden>
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="status-text" class="status-text"></span>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section id="empty-state" class="empty-state glass-panel" hidden>
+        <div class="empty-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="32" cy="32" r="26" stroke="currentColor" stroke-width="2" stroke-opacity="0.35"/>
+            <path d="M32 16L35.5 26.5L46 30L35.5 33.5L32 44L28.5 33.5L18 30L28.5 26.5L32 16Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <p id="empty-text" class="empty-text"></p>
+      </section>
+
+      <section id="podium-section" class="podium-section" hidden>
+        <div class="podium-grid">
+          <!-- RTL reading order: first item = right (Rank 2), second = center (Rank 1), third = left (Rank 3) -->
+          <article class="podium-card podium-rank-2" data-rank="2">
+            <div class="podium-rank-badge">2</div>
+            <div class="podium-avatar">
+              <svg class="avatar-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="12" cy="8.5" r="4" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M5 19.5C5.9 16.2 8.7 14.5 12 14.5C15.3 14.5 18.1 16.2 19 19.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="podium-username" dir="ltr"></div>
+            <div class="podium-score" dir="ltr"></div>
+          </article>
+
+          <article class="podium-card podium-rank-1" data-rank="1">
+            <div class="podium-crown" aria-hidden="true">
+              <svg viewBox="0 0 36 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3 22L6 8L13.5 15L18 4L22.5 15L30 8L33 22H3Z" fill="url(#crownGrad)" stroke="#FFE89E" stroke-width="1.5" stroke-linejoin="round"/>
+                <rect x="4" y="23.5" width="28" height="3" rx="1.5" fill="#F5C451"/>
+                <defs>
+                  <linearGradient id="crownGrad" x1="18" y1="4" x2="18" y2="22" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FFF0A8"/>
+                    <stop offset="100%" stop-color="#E5A922"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div id="champion-label" class="champion-badge"></div>
+            <div class="podium-rank-badge">1</div>
+            <div class="podium-avatar">
+              <svg class="avatar-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="12" cy="8.5" r="4" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M5 19.5C5.9 16.2 8.7 14.5 12 14.5C15.3 14.5 18.1 16.2 19 19.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="podium-username" dir="ltr"></div>
+            <div class="podium-score" dir="ltr"></div>
+          </article>
+
+          <article class="podium-card podium-rank-3" data-rank="3">
+            <div class="podium-rank-badge">3</div>
+            <div class="podium-avatar">
+              <svg class="avatar-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="12" cy="8.5" r="4" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M5 19.5C5.9 16.2 8.7 14.5 12 14.5C15.3 14.5 18.1 16.2 19 19.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="podium-username" dir="ltr"></div>
+            <div class="podium-score" dir="ltr"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="legends-section" class="legends-section" hidden>
+        <div class="section-heading-row">
+          <h2 id="legends-title" class="section-heading"></h2>
+        </div>
+        <div id="legends-grid" class="legends-grid"></div>
+      </section>
+
+      <section id="table-section" class="table-section glass-panel" hidden>
+        <div class="table-scroll">
+          <table class="leaderboard-table">
+            <thead>
+              <tr>
+                <th scope="col" data-col="rank" aria-sort="ascending">
+                  <button type="button" class="sort-btn is-active" data-sort="rank">
+                    <span class="col-label"></span>
+                    <span class="sort-arrow" aria-hidden="true"></span>
+                  </button>
+                </th>
+                <th scope="col" data-col="username" aria-sort="none">
+                  <button type="button" class="sort-btn" data-sort="username">
+                    <span class="col-label"></span>
+                    <span class="sort-arrow" aria-hidden="true"></span>
+                  </button>
+                </th>
+                <th scope="col" data-col="best_question" aria-sort="none">
+                  <button type="button" class="sort-btn" data-sort="best_question">
+                    <span class="col-label"></span>
+                    <span class="sort-arrow" aria-hidden="true"></span>
+                  </button>
+                </th>
+                <th scope="col" data-col="millions" aria-sort="none">
+                  <button type="button" class="sort-btn" data-sort="millions">
+                    <span class="col-label"></span>
+                    <span class="sort-arrow" aria-hidden="true"></span>
+                  </button>
+                </th>
+                <th scope="col" data-col="failed" aria-sort="none">
+                  <button type="button" class="sort-btn" data-sort="failed">
+                    <span class="col-label"></span>
+                    <span class="sort-arrow" aria-hidden="true"></span>
+                  </button>
+                </th>
+                <th scope="col" data-col="rerolls_left" aria-sort="none">
+                  <button type="button" class="sort-btn" data-sort="rerolls_left">
+                    <span class="col-label"></span>
+                    <span class="sort-arrow" aria-hidden="true"></span>
+                  </button>
+                </th>
+                <th scope="col" data-col="time_seconds" aria-sort="none">
+                  <button type="button" class="sort-btn" data-sort="time_seconds">
+                    <span class="col-label"></span>
+                    <span class="sort-arrow" aria-hidden="true"></span>
+                  </button>
+                </th>
+              </tr>
+            </thead>
+            <tbody id="table-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div id="footer-tagline" class="footer-tagline"></div>
+      <div id="footer-updated" class="footer-updated" hidden>
+        <span id="footer-updated-label" class="footer-updated-label"></span>
+        <span id="footer-updated-time" class="footer-updated-time" dir="ltr"></span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
