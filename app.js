@@ -1,5 +1,5 @@
 // Replace with your n8n GET webhook URL
-const N8N_ENDPOINT = "./sample-data.json";
+const N8N_ENDPOINT = "https://n8n-sbs.enoone.org/webhook/mil-leaderboard";
 const REFRESH_INTERVAL_MS = 5000;
 const REQUEST_TIMEOUT_MS = 4500;
 
