@@ -286,9 +286,17 @@ function renderTableRows(remainingPlayers) {
     const tr = document.createElement("tr");
 
     // 1. Official Rank
+    const rankNum = Number(player.rank) || 0;
     const tdRank = document.createElement("td");
     tdRank.className = "cell-rank";
-    tdRank.textContent = String(Number(player.rank) || 0);
+    if (rankNum >= 1 && rankNum <= 3) {
+      const rankPill = document.createElement("span");
+      rankPill.className = `table-rank-badge rank-${rankNum}`;
+      rankPill.textContent = String(rankNum);
+      tdRank.appendChild(rankPill);
+    } else {
+      tdRank.textContent = String(rankNum);
+    }
     tr.appendChild(tdRank);
 
     // 2. Player username
@@ -378,7 +386,7 @@ function renderLeaderboard(data) {
   renderPodium(players);
 
   renderTableHeaders(meta.labels);
-  renderTableRows(players.slice(3));
+  renderTableRows(players);
 }
 
 function handleSortClick(event) {
@@ -396,7 +404,7 @@ function handleSortClick(event) {
   if (state.lastData) {
     renderTableHeaders(state.lastData.meta?.labels);
     const players = Array.isArray(state.lastData.players) ? state.lastData.players : [];
-    renderTableRows(players.slice(3));
+    renderTableRows(players);
   }
 }
 
